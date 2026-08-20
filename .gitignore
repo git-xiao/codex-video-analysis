@@ -141,3 +141,31 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# Local secrets
+config/config.local.json
+.env
+*.key
+
+# Video / temporary analysis
+*.mp4
+*.mov
+*.avi
+*.mkv
+.video-analysis/
+temp/
+tmp/
+
+# Generated analysis
+GAME_OBSERVATION.md
+GAME_SPEC.md
+
+# Logs
+*.log
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# PowerShell / tooling temp
+*.tmp
