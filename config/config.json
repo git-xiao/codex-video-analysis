@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 2,
+  "video": {
+    "maxWidth": 720,
+    "maxFps": 30,
+    "maxBitrateKbps": 1800,
+    "bitrate": {
+      "width540": 1200,
+      "width720": 1500
+    },
+    "codec": "h264",
+    "pixelFormat": "yuv420p"
+  },
+  "gemini": {
+    "defaultProfile": "Balanced",
+    "profiles": {
+      "Economy": { "model": "gemini-3.7-flash", "thinking": "low" },
+      "Balanced": { "model": "gemini-3.7-flash", "thinking": "medium" },
+      "Quality": { "model": "gemini-3.1-pro-preview", "thinking": "high" }
+    },
+    "timeoutMinutes": 45,
+    "retry": { "maxRetries": 2, "delaySeconds": 5 }
+  },
+  "tools": {
+    "nodeVersion": "22.18.0",
+    "googleGenAiVersion": "2.18.0",
+    "ffmpegVersion": "9.0.1",
+    "ffmpegPackageUrl": "https://www.gyan.dev/ffmpeg/builds/packages/ffmpeg-9.0.1-essentials_build.zip",
+    "ffmpegChecksumUrl": "https://www.gyan.dev/ffmpeg/builds/packages/ffmpeg-9.0.1-essentials_build.zip.sha256",
+    "ffmpegExpectedSha256": "fec81ae03971d9dd4be3ebe02e263bd2ec1d789483f931bdba5f5715e65da2e9"
+  }
+}

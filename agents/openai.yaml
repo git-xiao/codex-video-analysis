@@ -1,0 +1,6 @@
+interface:
+  display_name: "Video Analysis / 视频分析"
+  short_description: "Analyze local video evidence / 分析本地视频证据与时间范围"
+  default_prompt: "Use $video-analysis to analyze a local video / 使用 $video-analysis 分析本地视频。"
+policy:
+  allow_implicit_invocation: true

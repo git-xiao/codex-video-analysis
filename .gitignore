@@ -169,3 +169,15 @@ Desktop.ini
 
 # PowerShell / tooling temp
 *.tmp
+
+# Bundled runtime tools
+/tools/node/
+/tools/gemini/
+/tools/genai/
+/tools/ffmpeg/
+/tools/.cache/
+.test-output/
+
+tests/
+
+开发清单.md
