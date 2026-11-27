@@ -48,8 +48,6 @@ stderr can emit `[GVR_PROGRESS]{...}` events with real stages and elapsed time. 
 
 The key comes from process-local `GEMINI_API_KEY` or `config/config.local.json`; never paste it into chat or commit it. The first run installs pinned Node.js, the official Google GenAI SDK, and FFmpeg under `tools/`; no Gemini CLI or system PATH is required.
 
-The repository remains at `E:\codex-skills\game-video-reverse`; the installed Skill directory is `C:\Users\SweetGame\.agents\skills\video-analysis`. Rename the old `$game-video-reverse` installation path instead of keeping both names; use `$video-analysis` in current invocations.
-
 ## License and sources
 
 Repository code is MIT licensed. Google GenAI SDK is Apache-2.0; Node.js uses its project license; the gyan.dev essentials FFmpeg build is GPLv3. See [Third-party notices](THIRD_PARTY_NOTICES.en.md) for pinned versions, sources, and checksums.

@@ -48,8 +48,6 @@ stderr 可输出带有真实阶段和耗时的 `[GVR_PROGRESS]{...}` 事件。FF
 
 Key 来自当前进程的 `GEMINI_API_KEY` 或 `config/config.local.json`；绝不粘贴到对话或提交到 Git。首次运行会在 `tools/` 下安装固定版本的 Node.js、官方 Google GenAI SDK 和 FFmpeg；不依赖 Gemini CLI 或系统 PATH。
 
-仓库仍位于 `E:\codex-skills\game-video-reverse`；安装的 Skill 目录为 `C:\Users\SweetGame\.agents\skills\video-analysis`。重命名旧 `$game-video-reverse` 安装路径而不是保留两个名称；当前调用使用 `$video-analysis`。
-
 ## 许可证与来源
 
 仓库代码使用 MIT License。Google GenAI SDK 使用 Apache-2.0；Node.js 使用其项目许可证；gyan.dev essentials FFmpeg 构建为 GPLv3。固定版本、来源和校验值见 [第三方说明](THIRD_PARTY_NOTICES.md)。
